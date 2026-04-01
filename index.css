@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  --color-yt-red: #FF0000;
+  --color-yt-black: #0F0F0F;
+  --color-yt-gray: #F1F1F1;
+  --color-yt-border: #E5E5E5;
+  --color-neon-green: #22C55E;
+  --color-neon-blue: #3B82F6;
+  
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --bg: #F9FAFB;
+  --ink: #111827;
+  --line: #E5E7EB;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+}
+
+.data-row {
+  border-bottom: 1px solid var(--line);
+  transition: background 0.2s ease;
+}
+
+.data-row:hover {
+  background: rgba(0, 0, 0, 0.02);
+}
+
+.glass-panel {
+  background: #FFFFFF;
+  border: 1px solid var(--line);
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+}
+
+.velocity-glow-high {
+  border-left: 4px solid var(--color-neon-green);
+}
+
+.velocity-glow-stable {
+  border-left: 4px solid var(--color-neon-blue);
+}
+
+.velocity-glow-prime {
+  opacity: 0.6;
+  border-left: 4px solid #9CA3AF;
+}
+
+.missed-opportunity {
+  filter: blur(2px) grayscale(0.5);
+  opacity: 0.7;
+  pointer-events: none;
+  background: #f9fafb !important;
+}
